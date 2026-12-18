@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "luxury",
+  "version": "${version}",
+  "name": "Luxury Client",
+  "description": "Client de box PvP: modulos HUD, backgrounds, totems custom e 3D swords.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.proximageracao.luxury.LuxuryClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "fabric-api": "*" }
+}
